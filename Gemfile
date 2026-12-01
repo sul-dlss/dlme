@@ -111,4 +111,4 @@ gem 'recaptcha', '~> 5.16'
 
 gem 'jsbundling-rails', '~> 1.3'
 
-gem 'json', '~> 2.0' # Pinned until Rails 8.1.4 is released https://github.com/rails/rails/issues/58685
+gem 'json', '~> 2.0' # json 3 removed JSON.fast_generate, which blacklight-spotlight 5.3.2 uses. Unpin once a release includes https://github.com/projectblacklight/spotlight/commit/e1880ea
