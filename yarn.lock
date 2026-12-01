@@ -1001,10 +1001,10 @@ openseadragon-rails@^1.0.1, openseadragon-rails@^1.0.11, openseadragon-rails@^1.
   dependencies:
     openseadragon "^5.0.1"
 
-openseadragon@^5.0.1:
-  version "5.0.1"
-  resolved "https://registry.yarnpkg.com/openseadragon/-/openseadragon-5.0.1.tgz#ad3aaccc6c0f733c3153131e9af05bc2e17a1952"
-  integrity sha512-a/hjouW9i3UfWxRADVYN2MyRhXMGnE7x9VVL7/4jXCcDLFyO4UM5o4RStYtqa5BfaHw/wMNAaD2WbxQF8f1pJg==
+openseadragon@^5.0.1, openseadragon@^6.1.1:
+  version "6.1.1"
+  resolved "https://registry.yarnpkg.com/openseadragon/-/openseadragon-6.1.1.tgz#fcdb1a106b4e2440ed4336b5eff4a79c0a3390e6"
+  integrity sha512-g4iKe2q8B642SaBT3+x4ZF3/8b1TxPPydyjmtrOLgDrlYWMKd9ZXM+1Cb/xa9DVySkvs/7l6HR1nHKfD5F3Tsw==
 
 param-case@^3.0.4:
   version "3.0.4"

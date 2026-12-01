@@ -16,7 +16,7 @@
     "bootstrap": "^5",
     "browser": "^0.2.6",
     "leaflet": "^1.9.3",
-    "openseadragon": "^5.0.1",
+    "openseadragon": "^6.1.1",
     "openseadragon-rails": "^1.0.17",
     "react": "^16.8.3",
     "react-dom": "^16.8.3",
@@ -42,5 +42,8 @@
     "@rollup/plugin-commonjs": "^29.0.2",
     "@rollup/plugin-node-resolve": "^16.0.3",
     "rollup": "^4.60.0"
+  },
+  "resolutions": {
+    "openseadragon": "^6.1.1"
   }
 }
