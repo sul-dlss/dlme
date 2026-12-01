@@ -100,7 +100,6 @@ gem 'okcomputer'
 gem 'slowpoke', '~> 0.4'
 gem 'ssrf_filter', '~> 1.6'
 
-
 gem 'cache_with_locale'
 
 gem 'i18n-tasks'
