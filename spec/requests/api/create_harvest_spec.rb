@@ -8,6 +8,7 @@ RSpec.describe 'Api::Harvests' do
   let(:secret) { 'secret' }
 
   before do
+    allow(ENV).to receive(:fetch).and_call_original
     allow(ENV).to receive(:fetch).with('API_TOKEN', '').and_return(secret)
   end
 

@@ -11,8 +11,6 @@ gem 'propshaft'
 # Use Puma as the app server
 gem 'puma', '~> 8.0'
 
-# Use Terser as compressor for JavaScript assets
-gem 'terser', '~> 1.1'
 # Build JSON APIs with ease. Read more: https://github.com/rails/jbuilder
 gem 'jbuilder', '~> 2.7'
 # Use Redis adapter for caching in production
