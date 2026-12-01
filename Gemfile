@@ -98,7 +98,6 @@ gem 'okcomputer'
 gem 'slowpoke', '~> 0.4'
 gem 'ssrf_filter', '~> 1.6'
 
-gem 'font-awesome-rails'
 
 gem 'cache_with_locale'
 
