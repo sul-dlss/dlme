@@ -86,7 +86,9 @@ Spotlight::Engine.config.routes.solr_documents = {
 Spotlight::Engine.config.exports[:resources] = false
 
 ActiveSupport::Reloader.to_prepare do
-  Spotlight::Etl::Context.error_reporter = lambda do |pipeline, exception, data|
-    Honeybadger.notify(exception, context: data, tags: ['etl'])
+  Spotlight::Etl::Context.error_reporter = lambda do |_pipeline, exception, data|
+    # Honeybadger requires the context to be a Hash, but Spotlight::Etl::SolrLoader passes the document as a JSON string.
+    context = data.is_a?(Hash) ? data : { data: }
+    Honeybadger.notify(exception, context:, tags: ['etl'])
   end
 end
