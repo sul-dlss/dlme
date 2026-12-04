@@ -26,24 +26,32 @@ module Spotlight
     end
 
     # Override show action to aggressively cache the response
-    # rubocop:disable Metrics/MethodLength
     def show
-      if @page.display_sidebar?
-        raw_response, raw_request = Rails.cache.fetch([current_exhibit, 'home', 'search_results']) do
-          response, _document_list = search_service.search_results
-          [response.to_h, response.request_params]
+      # Only HTML is supported. Without this, a JSON request falls through to
+      # catalog/show.json.jbuilder, which raises because there is no @document.
+      respond_to do |format|
+        format.html do
+          load_cached_search_results if @page.display_sidebar?
+
+          if @page.nil? || !@page.published?
+            render '/catalog/index'
+          else
+            render 'show'
+          end
         end
-
-        @response = Blacklight::Solr::Response.new(raw_response, raw_request, blacklight_config: blacklight_config)
-        @document_list = []
-      end
-
-      if @page.nil? || !@page.published?
-        render '/catalog/index'
-      else
-        render 'show'
       end
     end
-    # rubocop:enable Metrics/MethodLength
+
+    private
+
+    def load_cached_search_results
+      raw_response, raw_request = Rails.cache.fetch([current_exhibit, 'home', 'search_results']) do
+        response, _document_list = search_service.search_results
+        [response.to_h, response.request_params]
+      end
+
+      @response = Blacklight::Solr::Response.new(raw_response, raw_request, blacklight_config: blacklight_config)
+      @document_list = []
+    end
   end
 end
