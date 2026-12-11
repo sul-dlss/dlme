@@ -371,10 +371,18 @@
   dependencies:
     bootstrap ">=5.3.5 <6.0.0"
 
-"blacklight-gallery@^5.0.0 || ^6.0.0", blacklight-gallery@^6.1.0:
+"blacklight-gallery@^5.0.0 || ^6.0.0":
   version "6.1.0"
   resolved "https://registry.yarnpkg.com/blacklight-gallery/-/blacklight-gallery-6.1.0.tgz#fe06c5c639f08536b318c0e8666e14197c366db7"
   integrity sha512-tPhoJZBJSmAeAQjKX8G3eKD3L672fcwDfOKAAjgDTzHKPewDWrtnB0cdT1GJYsyMkjFWqctjtFucGLdVYkLnow==
+  dependencies:
+    blacklight-frontend ">=9.0.0-beta1"
+    openseadragon-rails "^1.0.11"
+
+blacklight-gallery@^6.2.0:
+  version "6.2.0"
+  resolved "https://registry.yarnpkg.com/blacklight-gallery/-/blacklight-gallery-6.2.0.tgz#547e891e4a4356072e8277e9bf3024b8eff05865"
+  integrity sha512-qiogiS1TkX9jD8R2oGrVyf9eNHI38k9a81i1mCGOr07nWXPJV6DIA6WwiELH6sTsOidNkAF61oYRugoEQSGudQ==
   dependencies:
     blacklight-frontend ">=9.0.0-beta1"
     openseadragon-rails "^1.0.11"

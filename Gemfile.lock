@@ -101,7 +101,7 @@ GEM
       rails (>= 7.2, < 9)
       view_component (~> 4.0)
       zeitwerk
-    blacklight-gallery (6.1.0)
+    blacklight-gallery (6.2.0)
       blacklight (~> 9.0)
       rails (>= 7.1, < 9)
     blacklight-hierarchy (6.9.0)
@@ -737,7 +737,7 @@ PLATFORMS
 
 DEPENDENCIES
   blacklight (~> 9.3)
-  blacklight-gallery (~> 6.1)
+  blacklight-gallery (~> 6.2)
   blacklight-hierarchy (~> 6.1)
   blacklight-oembed (>= 0.1.0)
   blacklight-spotlight (= 6.0.0.rc4)

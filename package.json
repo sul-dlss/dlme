@@ -9,7 +9,7 @@
     "@hotwired/turbo-rails": "^8.0.12",
     "@popperjs/core": "^2.11.8",
     "blacklight-frontend": "^9.3.0",
-    "blacklight-gallery": "^6.1.0",
+    "blacklight-gallery": "^6.2.0",
     "blacklight-hierarchy": "^6.1.0",
     "blacklight-oembed": "^1.4.2",
     "blacklight-range-limit": "^9.0.0",

@@ -76,7 +76,7 @@ gem 'friendly_id'
 gem 'riiif', '~> 2.0'
 gem 'sitemap_generator'
 
-gem 'blacklight-gallery', '~> 6.1'
+gem 'blacklight-gallery', '~> 6.2'
 gem 'blacklight-hierarchy', '~> 6.1'
 gem 'blacklight-oembed', '>= 0.1.0'
 gem 'blacklight_range_limit', '~> 9.0'
