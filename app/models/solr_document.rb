@@ -19,7 +19,7 @@ class SolrDocument
 
   # Reparse the IR and reformat it to a single line
   def export_as_ndjson
-    JSON.fast_generate(JSON.parse(export_as_ir))
+    JSON.generate(JSON.parse(export_as_ir))
   end
 
   # overriding the upstream method with our own that knows

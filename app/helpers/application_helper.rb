@@ -22,7 +22,7 @@ module ApplicationHelper
   def facet_path_for_type(config, facet_value)
     facet_field = link_to_config_pattern(config)
     facet_config = facet_configuration_for_field(facet_field)
-    facet_item_presenter(facet_config, facet_value, facet_field).href
+    facet_field_presenter(facet_config, nil).item_presenter(facet_value).href
   end
 
   # Generate a display value for multi-calendar date ranges

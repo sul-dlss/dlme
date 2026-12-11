@@ -67,8 +67,8 @@ group :deployment do
   gem 'dlss-capistrano'
 end
 
-gem 'blacklight', '~> 8.2'
-gem 'blacklight-spotlight', '~> 5.3'
+gem 'blacklight', '~> 9.3'
+gem 'blacklight-spotlight', '6.0.0.rc4'
 
 gem 'bootstrap_form', '~> 5.6' # needs to match Bootstrap version
 
@@ -76,7 +76,7 @@ gem 'friendly_id'
 gem 'riiif', '~> 2.0'
 gem 'sitemap_generator'
 
-gem 'blacklight-gallery', '~> 4.2'
+gem 'blacklight-gallery', '~> 6.2'
 gem 'blacklight-hierarchy', '~> 6.1'
 gem 'blacklight-oembed', '>= 0.1.0'
 gem 'blacklight_range_limit', '~> 9.0'
@@ -90,6 +90,7 @@ gem 'devise_invitable', '~> 2.0' # 3.x requires a devise_invitations table and d
 gem 'dry-validation'
 
 gem 'bot_challenge_page', '~> 1.0'
+gem 'faraday'
 gem 'honeybadger'
 gem 'http'
 gem 'lograge'
@@ -110,5 +111,3 @@ gem 'stimulus-rails', '~> 1.2'
 gem 'recaptcha', '~> 5.16'
 
 gem 'jsbundling-rails', '~> 1.3'
-
-gem 'json', '~> 2.0' # json 3 removed JSON.fast_generate, which blacklight-spotlight 5.3.2 uses. Unpin once a release includes https://github.com/projectblacklight/spotlight/commit/e1880ea

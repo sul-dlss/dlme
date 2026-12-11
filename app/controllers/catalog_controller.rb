@@ -70,11 +70,13 @@ class CatalogController < ApplicationController
     config.crawler_detector = ->(req) { req.env['HTTP_USER_AGENT'] && req.env['HTTP_USER_AGENT'] =~ /bot/i }
     config.max_page = 100
 
+    config.index.search_bar_component = SearchBarComponent
     config.header_component = HeaderComponent
     config.exhibit_navbar_component = Spotlight::ExhibitNavbarComponent
     config.document_solr_path = 'get'
     config.document_unique_id_param = 'ids'
     config.raw_endpoint.enabled = true
+    config.advanced_search.enabled = false
 
     config.index.title_field = Blacklight::Configuration::DisplayField.new(first: true,
                                                                            **multilingual_locale_aware_field('cho_title'))
