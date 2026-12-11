@@ -2,7 +2,7 @@
 
 ##
 # A class to model the statistics on the exhibit statistics dashboard.
-# This Dashboard class requires that a Blacklight SearchServices is injected into it
+# This Dashboard class requires that a Blacklight SearchService and SearchState are injected into it
 class StatisticsDashboard
   LOCALE_MAP = { 'ar' => 'ar-Arab' }.with_indifferent_access
   SOLR_PARAMS = {
@@ -35,10 +35,11 @@ class StatisticsDashboard
     ]
   }.freeze
 
-  attr_reader :search_service
+  attr_reader :search_service, :search_state
 
-  def initialize(search_service:)
+  def initialize(search_service:, search_state:)
     @search_service = search_service
+    @search_state = search_state
   end
 
   def items
@@ -74,7 +75,7 @@ class StatisticsDashboard
   end
 
   def search_builder
-    search_service.search_builder.merge(SOLR_PARAMS)
+    search_service.search_builder.with(search_state).merge(SOLR_PARAMS)
   end
 
   # Represents data in the Itms section of the dashboard

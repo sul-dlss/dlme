@@ -4,10 +4,10 @@ require 'rails_helper'
 
 RSpec.describe EmbedComponent, type: :component do
   let(:document) { SolrDocument.new(source) }
-  let(:presenter) { instance_double(Blacklight::IndexPresenter, thumbnail: thumbnail) }
+  let(:presenter) { instance_double(Blacklight::ShowPresenter, document: document, thumbnail: thumbnail) }
   let(:thumbnail) { instance_double(Blacklight::ThumbnailPresenter, exists?: true, render: 'thumbnail') }
 
-  let(:component) { described_class.new(document: document, presenter: presenter) }
+  let(:component) { described_class.new(presenter: presenter) }
   let(:rendered) { render_inline(component) }
 
   context 'with an embeddable resource' do

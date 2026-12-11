@@ -12,7 +12,11 @@ const rollupConfig = {
     sourcemap: true
   },
   external,
-  plugins: [resolve(), commonjs()]
+  plugins: [
+    resolve(),
+    // blacklight-gallery's bundle wraps masonry in UMD; its require() branches never run in the browser
+    commonjs({ exclude: ["node_modules/blacklight-gallery/**"] })
+  ]
 }
 
 export default rollupConfig

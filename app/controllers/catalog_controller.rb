@@ -75,6 +75,7 @@ class CatalogController < ApplicationController
     config.document_solr_path = 'get'
     config.document_unique_id_param = 'ids'
     config.raw_endpoint.enabled = true
+    config.advanced_search.enabled = false
 
     config.index.title_field = Blacklight::Configuration::DisplayField.new(first: true,
                                                                            **multilingual_locale_aware_field('cho_title'))
