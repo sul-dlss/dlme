@@ -437,13 +437,6 @@ body {
   @include truncate_title(4);
 }
 
-// Gallery documents are flex containers. Chrome sizes a -webkit-box title's
-// min-content at its full unwrapped width, so without this the card can't
-// shrink to its column and spills into the gutter.
-#documents.documents-gallery .thumbnail-container {
-  min-width: 0;
-}
-
 // Slideshow modal view
 #slideshow .item .caption > * {
   @include truncate_title(2);
