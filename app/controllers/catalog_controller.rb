@@ -70,6 +70,7 @@ class CatalogController < ApplicationController
     config.crawler_detector = ->(req) { req.env['HTTP_USER_AGENT'] && req.env['HTTP_USER_AGENT'] =~ /bot/i }
     config.max_page = 100
 
+    config.index.search_bar_component = SearchBarComponent
     config.header_component = HeaderComponent
     config.exhibit_navbar_component = Spotlight::ExhibitNavbarComponent
     config.document_solr_path = 'get'
