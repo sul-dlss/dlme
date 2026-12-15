@@ -39,8 +39,8 @@ RSpec.describe 'Statistics page' do
     StatisticsDashboard.new(search_service: instance_double(
       Blacklight::SearchService,
       repository: instance_double(Blacklight::Solr::Repository, search: stub_response),
-      search_builder: {}
-    ))
+      search_builder: instance_double(SearchBuilder, with: {})
+    ), search_state: instance_double(Blacklight::SearchState))
   end
 
   before do

@@ -11,7 +11,7 @@
       <tbody>
         <% items.by_type.each do |field| %>
           <% facet_config = facet_configuration_for_field(items.type_facet) %>
-          <% item_presenter = facet_item_presenter(facet_config, field['display_value'], items.type_facet) %>
+          <% item_presenter = facet_field_presenter(facet_config, nil).item_presenter(field['display_value']) %>
             
           <tr>
             <td class="<%= class_names('pl-4 indent-with-caret' => field['level'].positive?) %>">
@@ -36,7 +36,7 @@
       <tbody>
         <% items.by_language.each do |field| %>
           <% facet_config = facet_configuration_for_field(items.language_field) %>
-          <% item_presenter = facet_item_presenter(facet_config, field['value'], items.language_field) %>
+          <% item_presenter = facet_field_presenter(facet_config, nil).item_presenter(field['value']) %>
 
           <tr>
             <td>

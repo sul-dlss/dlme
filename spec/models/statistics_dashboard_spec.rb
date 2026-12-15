@@ -7,8 +7,8 @@ RSpec.describe StatisticsDashboard do
     described_class.new(search_service: instance_double(
       Blacklight::SearchService,
       repository: instance_double(Blacklight::Solr::Repository, search: stub_response),
-      search_builder: {}
-    ))
+      search_builder: instance_double(SearchBuilder, with: {})
+    ), search_state: instance_double(Blacklight::SearchState))
   end
 
   let(:stub_response) do

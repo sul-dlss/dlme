@@ -17,16 +17,12 @@ class ContributorsController < ApplicationController
   end
 
   def index
-    @statistics_dashboard = StatisticsDashboard.new(search_service: search_service)
+    @statistics_dashboard = StatisticsDashboard.new(search_service:, search_state:)
   end
 
-  # rubocop:disable Metrics/AbcSize
   def show
     provider_facet_field = "agg_provider_#{I18n.locale}"
-    results = CatalogController.search_service_class.new(
-      config: CatalogController.blacklight_config,
-      user_params: { f: { provider_facet_field => params[provider_facet_field] } }
-    ).search_results
+    results = provider_search_results(provider_facet_field)
     @provider_collection_field = "agg_data_provider_collection.#{StatisticsDashboard.mapped_locale}_ssim"
     @rows = results.facet_counts['facet_fields'][@provider_collection_field].each_slice(2)
 
@@ -34,9 +30,18 @@ class ContributorsController < ApplicationController
 
     render turbo_stream: turbo_stream.replace(collections_id, partial: 'collection')
   end
-  # rubocop:enable Metrics/AbcSize
 
   private
+
+  def provider_search_results(provider_facet_field)
+    config = CatalogController.blacklight_config
+    CatalogController.search_service_class.new(
+      config:,
+      search_state: CatalogController.search_state_class.new(
+        { f: { provider_facet_field => params[provider_facet_field] } }, config, self
+      )
+    ).search_results
+  end
 
   def attach_breadcrumbs
     nav = current_exhibit.main_navigations.find_by(nav_type: 'statistics')

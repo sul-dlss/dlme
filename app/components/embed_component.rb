@@ -2,14 +2,13 @@
 
 # Shows the media on the Blacklight show page
 class EmbedComponent < ViewComponent::Base
-  def initialize(document:, presenter:, **)
-    super
-    @document = document
+  def initialize(presenter:, **)
+    super()
     @presenter = presenter
   end
 
-  attr_reader :document, :presenter
+  attr_reader :presenter
 
-  delegate :thumbnail, to: :presenter
+  delegate :document, :thumbnail, to: :presenter
   delegate :render_document_partial, to: :helpers
 end
