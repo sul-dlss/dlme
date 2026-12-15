@@ -14,4 +14,4 @@
               [current_exhibit, @resource],
               method: :delete,
               class: 'btn btn-danger',
-              data: { confirm: 'Are you sure you want to destroy this source?' } %>
+              form: { data: { turbo_confirm: 'Are you sure you want to destroy this source?' } } %>
