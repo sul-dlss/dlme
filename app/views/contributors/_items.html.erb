@@ -12,7 +12,7 @@
         <% items.by_type.each do |field| %>
           <% facet_config = facet_configuration_for_field(items.type_facet) %>
           <% item_presenter = facet_field_presenter(facet_config, nil).item_presenter(field['display_value']) %>
-            
+
           <tr>
             <td class="<%= class_names('pl-4 indent-with-caret' => field['level'].positive?) %>">
               <%= link_to search_action_path(search_state.add_facet_params_and_redirect(items.type_facet, field['value'])), class: 'value' do %>

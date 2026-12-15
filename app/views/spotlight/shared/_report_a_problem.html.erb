@@ -1,5 +1,5 @@
-<% # Overridden from Spotlight to change markup around reporting_from text. We might be able to remove this override with a better seam %>
-<% # Copied from spotlight 3.0.0.rc2 %>
+<%# Overridden from Spotlight to change markup around reporting_from text. We might be able to remove this override with a better seam %>
+<%# Copied from spotlight 3.0.0.rc2 %>
 <div class="container">
   <div class="row justify-content-center">
     <% contact_form ||= Spotlight::ContactForm.new current_url: request.original_url.force_encoding('UTF-8') %>
@@ -29,7 +29,7 @@
         document.forms.new_contact_form.addEventListener('submit', async function(e) {
           e.preventDefault();
           if (typeof grecaptcha !== 'undefined' && grecaptcha) {
-            const response = await grecaptcha.execute("<%= Recaptcha.configuration.site_key %>", { action: 'feedback' });
+            const response = await grecaptcha.execute(<%= Recaptcha.configuration.site_key.to_json %>, { action: 'feedback' });
             const element = document.getElementById('g-recaptcha-response-data-feedback');
             if (element) element.value = response;
           }

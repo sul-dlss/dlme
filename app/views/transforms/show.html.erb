@@ -48,10 +48,10 @@
       border-color: #6c757d;
     }
     </style>
-    <% # Has to have a single root element %>
+    <%# Has to have a single root element %>
     <div>
-      <button id='prev' class="btn">Previous</button>
-      <button id='next' class="btn">Next</button>
+      <button id="prev" class="btn">Previous</button>
+      <button id="next" class="btn">Next</button>
 
       <table class="table">
         <thead>
@@ -69,7 +69,7 @@
     </div>
 </template>
 <transform-status table="transform-result-table" url="/transform_result">
-  <style>
+  <style> <%# herb:disable html-head-only-elements %>
     @keyframes spinner-border {
       to { transform: rotate(360deg); }
     }

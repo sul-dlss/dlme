@@ -29,6 +29,8 @@ group :development, :test do
   # See https://guides.rubyonrails.org/debugging_rails_applications.html#debugging-with-the-debug-gem
   gem 'debug'
 
+  gem 'herb', '~> 0.10'
+
   # Adds support for Capybara system testing and selenium driver
   gem 'capybara', '~> 3.0'
   gem 'rspec_junit_formatter'

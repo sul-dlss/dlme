@@ -11,7 +11,7 @@
 
       <div id="collapseIr" class="collapse" aria-labelledby="headingIr">
         <div class="card-body">
-          <%= debug document.intermediate_representation %>
+          <%= debug document.intermediate_representation %> <%# herb:disable erb-no-debug-output %>
         </div>
       </div>
     </div>
@@ -25,7 +25,7 @@
       </div>
       <div id="collapseSolr" class="collapse" aria-labelledby="headingSolr">
         <div class="card-body" style="width: 800px;">
-          <%= debug document.to_h %>
+          <%= debug document.to_h %> <%# herb:disable erb-no-debug-output %>
         </div>
       </div>
     </div>
