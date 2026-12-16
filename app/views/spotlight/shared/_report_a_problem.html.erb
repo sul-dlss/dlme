@@ -29,7 +29,7 @@
         document.forms.new_contact_form.addEventListener('submit', async function(e) {
           e.preventDefault();
           if (typeof grecaptcha !== 'undefined' && grecaptcha) {
-            const response = await grecaptcha.execute(<%= Recaptcha.configuration.site_key.to_json %>, { action: 'feedback' });
+            const response = await grecaptcha.execute(<%== Recaptcha.configuration.site_key.to_json %>, { action: 'feedback' });
             const element = document.getElementById('g-recaptcha-response-data-feedback');
             if (element) element.value = response;
           }
