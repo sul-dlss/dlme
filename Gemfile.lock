@@ -140,7 +140,7 @@ GEM
       riiif (~> 2.0)
       ssrf_filter (~> 1.0)
       view_component (~> 4.0)
-    blacklight_range_limit (9.3.0)
+    blacklight_range_limit (9.4.0)
       blacklight (>= 7.25.2, < 10)
       view_component (>= 2.54, < 5)
     bootsnap (1.27.0)

@@ -2,6 +2,11 @@
 
 # Override the date range component to support multiple calendar systems
 class MultilingualDateRangeComponent < ViewComponent::Base
+  TICK_LABEL_KEYS = {
+    'gregorian' => { negative: 'date.bce', positive: 'date.ce' },
+    'hijri' => { negative: 'date.bh', positive: 'date.h' }
+  }.freeze
+
   def initialize(facet_field:, layout: nil, classes: BlacklightRangeLimit.classes)
     super()
 
@@ -23,6 +28,15 @@ class MultilingualDateRangeComponent < ViewComponent::Base
       other_field_name => helpers.search_facet_path(id: other_field_name),
       field_name => helpers.search_facet_path(id: field_name)
     }
+  end
+
+  # Localized year formats for the range limit chart's axis labels, interpolated by range_limit_tick_formatter.js
+  def tick_labels
+    TICK_LABEL_KEYS.fetch(field_type).transform_values { |key| t(key, year: '{year}') }
+  end
+
+  def field_type
+    facet_configuration[:configured_range_fields].find { |f| f[:field] == field_name }[:type]
   end
 
   def facet_configuration
