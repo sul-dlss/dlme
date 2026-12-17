@@ -194,8 +194,6 @@ GEM
       ostruct
     connection_pool (3.0.3)
     crass (1.0.9)
-    cssbundling-rails (1.4.3)
-      railties (>= 6.0.0)
     csv (3.3.7)
     date (3.7.0)
     debug (1.11.2)
@@ -333,7 +331,6 @@ GEM
     grpc (1.86.0-x86_64-linux-gnu)
       google-protobuf (>= 3.25, < 5.0)
       googleapis-common-protos-types (~> 1.0)
-    herb (0.11.3)
     herb (0.11.3-arm64-darwin)
     herb (0.11.3-x86_64-linux-gnu)
     highline (3.1.2)
@@ -734,7 +731,6 @@ DEPENDENCIES
   capistrano-rails
   capybara (~> 3.0)
   config
-  cssbundling-rails (~> 1.1)
   debug
   devise
   devise-guests (~> 0.6)

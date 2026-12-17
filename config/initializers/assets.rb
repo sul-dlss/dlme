@@ -10,5 +10,7 @@ Rails.application.config.assets.paths << Rails.root.join('app', 'assets', 'fonts
 # Add openseadragon images to the asset load path.
 Rails.application.config.assets.paths << Rails.root.join('node_modules/openseadragon/build/openseadragon/images')
 
-# These are bundled by PostCSS into app/assets/builds, so don't serve the source files.
-Rails.application.config.assets.excluded_paths << Rails.root.join('app/assets/stylesheets')
+# Stylesheets from npm packages that aren't provided by a gem
+Rails.application.config.assets.paths << Rails.root.join('node_modules/bootstrap/dist/css')
+Rails.application.config.assets.paths << Rails.root.join('node_modules/leaflet/dist')
+Rails.application.config.assets.paths << Rails.root.join('node_modules/openseadragon-rails/app/assets/stylesheets')
