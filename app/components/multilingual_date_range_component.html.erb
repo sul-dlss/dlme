@@ -4,12 +4,11 @@
   <% end %>
   <% component.with_body do %>
     <div
-      data-date-range-selector
-      data-date-range-selector-original-field="<%= field_name %>"
-      data-date-range-selector-paths="<%= date_range_switcher_query_paths.to_json %>"
+      data-controller="date-range-selector"
+      data-date-range-selector-paths-value="<%= date_range_switcher_query_paths.to_json %>"
     >
       <% unless @facet_field.in_modal? %>
-        <form autocomplete="off">
+        <form autocomplete="off" data-action="change->date-range-selector#switch">
           <div class="form-group">
             <div class="row">
               <legend class="col-form-label col-sm-2 col-lg-5 pt-0 text-nowrap"><%= t('date_range_calendar') %></legend>
@@ -26,7 +25,7 @@
         </form>
       <% end %>
 
-      <div class="custom-range-limit-container">
+      <div class="custom-range-limit-container" data-date-range-selector-target="container">
         <%= render range_limit_component %>
 
         <% unless @facet_field.in_modal? && !request.xhr? %>

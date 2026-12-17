@@ -4,6 +4,9 @@
 
 import { application } from "./application"
 
+import DateRangeSelectorController from "./date_range_selector_controller"
+application.register("date-range-selector", DateRangeSelectorController)
+
 import LineCollapseController from "./line_collapse_controller"
 application.register("line-collapse", LineCollapseController)
 
