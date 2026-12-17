@@ -1,12 +1,10 @@
-$breadcrumb-item-padding-x: 0.5rem !default;
-
 .facet-label .facet-select,
 .facet-label .selected,
 .filter-value,
 .tooltip-inner,
 .document-metadata dd,
 .browse-category-title,
-.blacklight-browse-show h1 .title,
+.blacklight-browse-show :is(h1, .h1) .title,
 .blacklight-contributors-show .value,
 .index_title a {
   unicode-bidi: plaintext;
@@ -30,16 +28,16 @@ $breadcrumb-item-padding-x: 0.5rem !default;
   & body {
     text-align: right;
     direction: rtl;
-    // Custom font for using Eastern Arabic numerals in Arabic / RTL UI
-    font-family: "easternarabicnumeralregular", $font-family-base;
+    /* Custom font for using Eastern Arabic numerals in Arabic / RTL UI */
+    font-family: "easternarabicnumeralregular", var(--bs-body-font-family);
   }
 
-  // Use Western Arabic numerals for inputs and facet labels
+  /* Use Western Arabic numerals for inputs and facet labels */
   input,
   textarea,
   .metadata-value,
   .facet-label {
-    font-family: $font-family-base;
+    font-family: var(--bs-body-font-family);
   }
 
   .form-check {
@@ -57,10 +55,10 @@ $breadcrumb-item-padding-x: 0.5rem !default;
   }
 
   .dl-invert dt {
-    @media (max-width: breakpoint-max(sm)) {
+    @media (width < 768px) {
       text-align: right;
     }
-    @media (min-width: breakpoint-max(sm)) {
+    @media (width >= 768px) {
       text-align: left;
     }
   }
@@ -107,9 +105,9 @@ $breadcrumb-item-padding-x: 0.5rem !default;
     padding-right: 0.3em;
   }
 
-  // blacklight-hierarchy overrides
+  /* blacklight-hierarchy overrides */
   ul.facet-hierarchy {
-    // Fix spacing on facet icons/counts
+    /* Fix spacing on facet icons/counts */
     padding-right: 0;
 
     ul {
@@ -176,13 +174,13 @@ $breadcrumb-item-padding-x: 0.5rem !default;
   }
 }
 
-// override https://github.com/twbs/bootstrap/blob/41e325303fe650ae720814d400ff9792f00f4e2a/scss/_button-group.scss#L39-L43
-// Probably removable in Bootstrap 6
+/* override https://github.com/twbs/bootstrap/blob/41e325303fe650ae720814d400ff9792f00f4e2a/scss/_button-group.scss#L39-L43
+   Probably removable in Bootstrap 6 */
 .btn-group {
-  // Prevent double borders when buttons are next to each other
+  /* Prevent double borders when buttons are next to each other */
   > :not(.btn-check:first-child) + .btn,
   > .btn-group:not(:first-child) {
     margin-left: unset;
-    margin-inline-start: calc(-1 * #{$btn-border-width});
+    margin-inline-start: calc(-1 * var(--bs-border-width));
   }
 }

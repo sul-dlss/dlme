@@ -1,0 +1,24 @@
+@import url("https://fonts.googleapis.com/css?family=Markazi+Text:400,500,700&display=swap");
+@import url("variables.css");
+@import url("bootstrap.css");
+@import url("bootstrap_overrides.css");
+@import url("blacklight.css");
+@import url("blacklight_overrides.css");
+
+@import url("blacklight_gallery/gallery.css");
+@import url("blacklight_gallery/masonry.css");
+@import url("blacklight_gallery/slideshow.css");
+@import url("blacklight_gallery/osd_viewer.css");
+@import url("blacklight/hierarchy/hierarchy.css");
+@import url("leaflet.css");
+@import url("spotlight.css");
+@import url("spotlight_overrides.css");
+@import url("heading_classes.css");
+@import url("openseadragon/openseadragon.css");
+@import url("footer.css");
+@import url("dlme.css");
+@import url("eastern_arabic_numeral_font.css");
+@import url("rtl.css");
+@import url("mirador.css");
+@import url("metadata_collapse.css");
+@import url("custom_blacklight_range_limit.css");

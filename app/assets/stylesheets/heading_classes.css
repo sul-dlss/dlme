@@ -1,0 +1,69 @@
+/*
+ * Bootstrap's Sass extends the h1-h6 elements to the .h1-.h6 classes, which used to apply to every
+ * stylesheet in our Sass build. These keep the library styles for headings that DLME relied on
+ * applying to elements using the .h1-.h6 classes.
+ */
+:is(.h1, .h2, .h3, .h4, .h5, .h6) {
+  & + .instructions {
+    border-top: 1px solid lightgray;
+    padding-top: 5px;
+  }
+
+  .badge {
+    font-size: 1rem;
+    vertical-align: super;
+  }
+}
+
+#sidebar .h4 {
+  line-height: 2;
+}
+
+.documents-slideshow .slideshow .h3 {
+  background-color: whitesmoke;
+  border-radius: 3px;
+  border: 1px solid var(--bs-gray-400);
+  display: inline-block;
+  font-size: 16px;
+  margin: 10px auto;
+  padding: 10px 15px;
+}
+
+.item-grid-block .h3,
+.empty-page-block .h2 {
+  margin-top: 0;
+}
+
+.carousel-block .carousel-caption .h3 {
+  padding-left: 2rem;
+  padding-right: 2rem;
+}
+
+#report-problem-form .h2 {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+:is(.document, tr.doc-row, li.dd-item, .autocomplete-item).blacklight-private .h1::after {
+  --spotlight-badge-color: black;
+  background-color: rgba(var(--bs-warning-rgb), var(--bs-bg-opacity, 1)) !important;
+  border-radius: var(--bs-border-radius);
+  color: var(--spotlight-badge-color);
+  content: "Private";
+  display: inline-block;
+  font-size: 0.75em;
+  font-weight: 700;
+  line-height: 1;
+  margin-left: 3px;
+  padding: 0.35em 0.65em;
+  text-align: center;
+  vertical-align: baseline;
+  white-space: nowrap;
+}

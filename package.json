@@ -19,7 +19,6 @@
     "openseadragon-rails": "^1.0.17",
     "react": "^16.8.3",
     "react-dom": "^16.8.3",
-    "sass": "^1.58.3",
     "sir-trevor": "^0.8.2",
     "sortablejs": "^1.15.6",
     "spotlight-frontend": "^6.0.0"
@@ -29,7 +28,6 @@
     "defaults"
   ],
   "scripts": {
-    "build:css": "sass ./app/assets/stylesheets/application.sass.scss:./app/assets/builds/application.css --no-source-map --load-path=node_modules",
     "build": "rollup -c --bundleConfigAsCjs rollup.config.js"
   },
   "main": "index.js",

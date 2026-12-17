@@ -1,5 +1,3 @@
-@import 'blacklight-frontend/app/assets/stylesheets/blacklight/blacklight';
-
 #documents {
   .index_title {
     font-size: 1.45rem;
@@ -8,11 +6,11 @@
 
   &.documents-list {
     .document {
-      border-color: $color-gray-dark;
+      border-color: var(--dlme-color-gray-dark);
       box-sizing: content-box;
       min-height: 100px;
-      padding-bottom: spacer(3);
-      padding-top: spacer(3);
+      padding-bottom: 1rem;
+      padding-top: 1rem;
     }
 
     .documentHeader,
@@ -26,8 +24,8 @@
       margin: 0;
       padding: 0;
 
-      // we don't know what size thumbnails we're getting so enforce
-      // hard constraints for the index view
+      /* we don't know what size thumbnails we're getting so enforce
+         hard constraints for the index view */
       img {
         max-height: 100px;
         max-width: 100px;
@@ -40,8 +38,10 @@
   max-width: 50ch;
 }
 
-#sortAndPerPage {
-  .btn {
-    @extend .btn-sm;
-  }
+/* Small buttons, like .btn-sm */
+#sortAndPerPage .btn {
+  --bs-btn-padding-y: 0.25rem;
+  --bs-btn-padding-x: 0.5rem;
+  --bs-btn-font-size: 1.09375rem;
+  --bs-btn-border-radius: var(--bs-border-radius-sm);
 }
