@@ -70,7 +70,7 @@ group :deployment do
 end
 
 gem 'blacklight', '~> 9.3'
-gem 'blacklight-spotlight', '6.0.0.rc4'
+gem 'blacklight-spotlight', '~> 6.0'
 
 gem 'bootstrap_form', '~> 5.6' # needs to match Bootstrap version
 
