@@ -22,6 +22,10 @@ jobs:
         with:
           bundler-cache: true
           ruby-version: ${{ matrix.ruby }}
+      - name: Run herb analyze
+        run: bundle exec herb analyze app
+      - name: Run herb lint
+        run: bundle exec herb lint app
       - name: Install JS dependencies
         run: yarn install --frozen-lockfile
       - name: Set up the database
