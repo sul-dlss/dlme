@@ -25,6 +25,7 @@ RSpec.describe 'Custom range limit functionality', js: true do
     expect(page).to have_no_css '.facet-limit.blacklight-cho_date_range_hijri_isim'
     find('.facet-limit.blacklight-cho_date_range_norm_isim').click
     expect(page).to have_css '#selected_range_field_cho_date_range_norm_isim[checked="checked"]'
+    expect(page).to have_css '[data-range-tick-labels=\'{"negative":"{year} BCE","positive":"{year} CE"}\']'
   end
 
   it 'switches the range limit to the Hijri calendar' do
@@ -35,6 +36,7 @@ RSpec.describe 'Custom range limit functionality', js: true do
     expect(page).to have_field 'range[cho_date_range_hijri_isim][begin]'
     expect(page).to have_no_field 'range[cho_date_range_norm_isim][begin]'
     expect(page).to have_css '.blacklight-range-limit-chart'
+    expect(page).to have_css '[data-range-tick-labels=\'{"negative":"{year} BH","positive":"{year} H"}\']'
   end
 
   it 'custom data attributes needed are available' do

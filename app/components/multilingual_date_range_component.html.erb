@@ -26,7 +26,9 @@
       <% end %>
 
       <div class="custom-range-limit-container" data-date-range-selector-target="container">
-        <%= render range_limit_component %>
+        <div data-range-tick-labels="<%= tick_labels.to_json %>">
+          <%= render range_limit_component %>
+        </div>
 
         <% unless @facet_field.in_modal? && !request.xhr? %>
           <%= tag.div class: 'more_facets' do

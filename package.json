@@ -12,7 +12,7 @@
     "blacklight-gallery": "^6.2.0",
     "blacklight-hierarchy": "^6.1.0",
     "blacklight-oembed": "^1.4.2",
-    "blacklight-range-limit": "^9.0.0",
+    "blacklight-range-limit": "^9.4.0",
     "bootstrap": "^5",
     "leaflet": "^1.9.3",
     "openseadragon": "^6.1.1",

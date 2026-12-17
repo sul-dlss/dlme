@@ -15,7 +15,11 @@ import oembed from "blacklight-oembed/app/assets/javascripts/blacklight_oembed/o
 import "blacklight-gallery/blacklight-gallery.esm.js"
 window.Blacklight = Blacklight
 import BlacklightRangeLimit from "blacklight-range-limit"
-BlacklightRangeLimit.init({ onLoadHandler: Blacklight.onLoad })
+import rangeLimitTickFormatter from "./range_limit_tick_formatter"
+BlacklightRangeLimit.init({
+  onLoadHandler: Blacklight.onLoad,
+  tickFormatter: rangeLimitTickFormatter
+})
 
 Blacklight.onLoad(function () {
   Spotlight.activate()
