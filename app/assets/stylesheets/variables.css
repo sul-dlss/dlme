@@ -1,0 +1,21 @@
+:root {
+  --dlme-color-primary: #0f2450;
+  --dlme-color-blackish: #2e2d29;
+  --dlme-color-black-medium: #585754;
+  --dlme-color-black-light: #777;
+  --dlme-color-gray-dark: #adb5bd;
+  --dlme-color-gray-medium: #ccc;
+  --dlme-color-gray-light: #ededed;
+  --dlme-color-gray-lighter: #edeeef;
+  --dlme-color-gray-lightest: #f8f8f8;
+
+  --dlme-text-color: #343a40;
+  --dlme-body-background-color: #f7f7f7;
+
+  --dlme-footer-height: 160px;
+  --dlme-footer-top-margin: 20px;
+  --dlme-footer-mobile-adjustment: 100px;
+
+  --dlme-topnav-background-color: rgb(15 36 80 / 85%);
+  --dlme-navbar-active-bg: rgb(255 255 255 / 33%);
+}

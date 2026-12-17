@@ -17,9 +17,11 @@
     "leaflet": "^1.9.3",
     "openseadragon": "^6.1.1",
     "openseadragon-rails": "^1.0.17",
+    "postcss": "^8.5.35",
+    "postcss-cli": "^12.0.0",
+    "postcss-import": "^17.0.1",
     "react": "^16.8.3",
     "react-dom": "^16.8.3",
-    "sass": "^1.58.3",
     "sir-trevor": "^0.8.2",
     "sortablejs": "^1.15.6",
     "spotlight-frontend": "^6.0.0"
@@ -29,7 +31,7 @@
     "defaults"
   ],
   "scripts": {
-    "build:css": "sass ./app/assets/stylesheets/application.sass.scss:./app/assets/builds/application.css --no-source-map --load-path=node_modules",
+    "build:css": "postcss ./app/assets/stylesheets/application.postcss.css -o ./app/assets/builds/application.css",
     "build": "rollup -c --bundleConfigAsCjs rollup.config.js"
   },
   "main": "index.js",
